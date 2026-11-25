@@ -1,4 +1,4 @@
-# Hi, I'm Gang Wang
+# Hi, I'm Richard Wang
 
 **Software Engineer | Computer Vision | Robotics Perception**
 
